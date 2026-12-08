@@ -1,0 +1,285 @@
+@media screen and (max-width: 1200px) {
+    #desktop-nav {
+        display: none;
+    }
+
+    #hamburger-nav {
+        display: flex;
+    }
+}
+
+/* ---------- Tablet & below ---------- */
+@media screen and (max-width: 1024px) {
+    section {
+        margin: 0 3rem;
+    }
+
+    /* keep the hamburger dropdown above the sections that follow it */
+    .hamburger-menu {
+        z-index: 10;
+    }
+
+    .arrow {
+        right: 0;
+    }
+}
+
+/* ---------- Phones & small tablets ---------- */
+@media screen and (max-width: 768px) {
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    body {
+        height: auto;
+    }
+
+    /* Sections: let content decide the height instead of fixed vh */
+    section {
+        margin: 0 1.25rem;
+        height: auto;
+        min-height: 0;
+        padding-bottom: 4rem;
+    }
+
+    #profile {
+        height: auto;
+        min-height: 70vh;
+        gap: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    #about {
+        padding: 3rem 0 4rem;
+    }
+
+    #contact {
+        height: auto;
+        min-height: 60vh;
+        padding-bottom: 3rem;
+    }
+
+    /* Typography */
+    .title {
+        font-size: 2.25rem;
+    }
+
+    .experience-sub-title {
+        font-size: 1.4rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .text-container p {
+        font-size: 0.95rem;
+    }
+
+    /* Stack the card rows */
+    .about-containers {
+        flex-direction: column;
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .details-container {
+        flex: none;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .section-container {
+        flex-direction: column;
+    }
+
+    /* Cards that sit in a row inside projects/certifications */
+    .project-img {
+        width: 100%;
+        height: auto;
+        max-width: 22rem;
+    }
+
+    .article-container {
+        gap: 1.5rem;
+    }
+
+    /* Scroll-down arrow stays inside the screen */
+    .arrow {
+        right: 0;
+        bottom: 1rem;
+    }
+
+    /* Contact */
+    .contact-info-upper-container {
+        flex-direction: column;
+        align-items: center;
+        margin: 1.5rem auto;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-info-container {
+        margin: 0.75rem;
+    }
+
+    .contact-info-container p {
+        font-size: 1rem;
+        word-break: break-word;
+    }
+
+    /* Footer */
+    footer {
+        height: auto;
+        padding-bottom: 1.5rem;
+    }
+
+    footer nav {
+        height: auto;
+        padding: 1rem 0;
+    }
+
+    footer .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem 1.25rem;
+        font-size: 1rem;
+    }
+
+    footer p {
+        font-size: 0.8rem;
+        padding: 0 0.5rem;
+    }
+}
+
+/* ---------- Small phones ---------- */
+@media screen and (max-width: 480px) {
+    #hamburger-nav {
+        height: 12vh;
+        justify-content: space-between;
+        padding: 0 1.25rem;
+    }
+
+    .logo {
+        font-size: 1.35rem;
+    }
+
+    .title {
+        font-size: 1.85rem;
+    }
+
+    .section_text_p1 {
+        font-size: 1rem;
+    }
+
+    .btn-container {
+        gap: 0.75rem;
+    }
+
+    .details-container {
+        padding: 1.25rem 1rem;
+    }
+
+    .menu-links a {
+        font-size: 1.25rem;
+    }
+}
+
+
+/* ---------- Hamburger: transparent menu + click animations ---------- */
+@media screen and (max-width: 1200px) {
+
+    /* Icon: smooth morph into an X (the original transitions used "0.3"
+       with no unit, so the browser ignored them) */
+    .hamburger-icon {
+        transition: transform 0.2s ease;
+    }
+
+    .hamburger-icon:active {
+        transform: scale(0.88);
+    }
+
+    .hamburger-icon span {
+        transition: transform 0.35s ease, opacity 0.25s ease;
+        transform-origin: center;
+    }
+
+    .hamburger-icon.open span:first-child {
+        transform: translateY(11px) rotate(45deg);
+    }
+
+    .hamburger-icon.open span:nth-child(2) {
+        opacity: 0;
+        transform: scaleX(0);
+    }
+
+    .hamburger-icon.open span:last-child {
+        transform: translateY(-11px) rotate(-45deg);
+    }
+
+    /* Dropdown: transparent glass panel that fades + slides in */
+    .menu-links {
+        background-color: rgba(0, 0, 0, 0.35);
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+        border: 1px solid transparent;
+        border-radius: 1rem;
+        margin-top: 0.75rem;
+        min-width: 11rem;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(-12px) scale(0.96);
+        transform-origin: top right;
+        transition: max-height 0.4s ease,
+                    opacity 0.3s ease,
+                    transform 0.3s ease,
+                    visibility 0s linear 0.3s,
+                    border-color 0.3s ease;
+    }
+
+    .menu-links.open {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0) scale(1);
+        border-color: rgba(255, 255, 255, 0.25);
+        transition: max-height 0.4s ease,
+                    opacity 0.3s ease,
+                    transform 0.3s ease,
+                    visibility 0s,
+                    border-color 0.3s ease;
+    }
+
+    .menu-links a {
+        color: white;
+        transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .menu-links a:hover {
+        color: white;
+        text-decoration: none;
+        background-color: rgba(255, 255, 255, 0.12);
+    }
+
+    .menu-links a:active {
+        transform: scale(0.95);
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Links drop in one after another */
+    .menu-links li {
+        opacity: 0;
+        transform: translateY(-8px);
+        transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .menu-links.open li {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .menu-links.open li:nth-child(1) { transition-delay: 0.08s; }
+    .menu-links.open li:nth-child(2) { transition-delay: 0.14s; }
+    .menu-links.open li:nth-child(3) { transition-delay: 0.20s; }
+    .menu-links.open li:nth-child(4) { transition-delay: 0.26s; }
+}

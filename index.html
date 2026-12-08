@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+<body>
+    
+
+
+    <div class="wrapper">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+
+    <nav id="desktop-nav">
+        <h1 class="title1" data-text="PORTFOLIO">PORTFOLIO</h1>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Languages</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        </nav>
+
+        <nav id="hamburger-nav">
+           <!-- <div class="logo">Portfolio</div>-->
+            <div class="title1" >Portfolio</div>
+            <div class="hamburger-menu">
+                <div class="hamburger-icon" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+              <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+              </div>
+            </div>
+        </nav>
+     <section id="profile">
+       <!-- <div class="section_pic-container">
+            <img src="./assets/profile-pic.png" alt="Anele Mabentsela profile pic"/>
+        </div> -->
+        <div class="section_text">
+            <p class="section_text_p1">Hello, I'm</p>
+            <h1 class="title"><span class="loop-type"></span></h1>
+            
+        <div class="btn-container">
+            <button class="btn btn-color-2" onclick="">Download CV</button>
+            <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
+        </div>
+        <div id="socials-container">
+            <img src="./assets/linkedinwhite.png" 
+            alt="My LinkedIn Profile" 
+            class="icon" 
+            onclick="location.href='https://linkedin.com/'"
+            />
+            
+            <img src="./assets/githubwhite.png" 
+            alt="My Github Profile" 
+            class="icon" 
+            onclick="location.href='https://github.com/'"
+            />
+        </div>
+        </div>
+     </section>
+     <section id="about">
+          
+    <h1 class="title">About Me</h1>
+    <div class="section-container">
+       <!--<div class="section_pic-container">
+            <img src="./assets/about-pic.png" alt="Profile Picture" class="about-pic"/>
+        </div>--> 
+        <div class="about-details-container">
+            <div class="about-containers"> 
+                <div class="details-container">
+                    <img src="./assets/expwhite.png" alt="Experience icon" class="icon" />
+                <h3>Certifications</h3>
+                <p>OCI AI Vector Search<br/> OCI AI Foundations<br/>OCI Data Science<br/>OCI Generative AI</p>
+                </div>
+                <div class="details-container">
+                    <img src="./assets/eduwhite.png" 
+                    alt="Education icon" 
+                    class="icon" 
+                    />
+                    <h3>Education</h3>
+                    <p>Diploma in IT(Currently in 3rd Year)<br/><br/>Richfield Graduate Institute Of Technology</p>
+                </div>
+            </div>
+            <div class="text-container">
+                <p>I am a passionate and driven third-year student at Richfield Graduate Institute of Technology, specializing in data science. I hold professional certifications in Oracle Cloud Infrastructure, including Generative AI, Vector AI Search, and Data Science. I am actively working on several data science and machine learning projects, where I apply analytical and technical skills to extract insights, build predictive models, and solve real-world problems. My enthusiasm for leveraging data to drive informed decisions motivates me to continuously learn and grow in this rapidly evolving field.</p>
+            </div>
+        </div>
+    </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'"/>
+    </section>
+
+    <section id="experience">
+        
+        <h1 class="title">Languages</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Frontend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/chatmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>HTML</h3>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/chatmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>CSS</h3>
+                                
+                            </div>
+                        </article>
+                       <!-- <article>
+                            <img src="./assets/checkmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>TypeScript</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>HTML</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>HTML</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>HTML</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>-->
+                    </div>
+                </div>
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Backend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/chatmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>JavaScript</h3>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/chatmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>Java</h3>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/chatmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>Python</h3>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/chatmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>PHP</h3>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/chatmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>Visual Basic</h3>
+                                
+                            </div>
+                        </article>
+                       <!-- <article>
+                            <img src="./assets/checkmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>HTML</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>-->
+                    </div>
+                </div>
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Database</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/chatmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>SQL</h3>
+                                
+                            </div>
+                        </article>
+                       <!-- <article>
+                            <img src="./assets/checkmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>Java</h3>
+                                
+                            </div>
+                        </article>-->
+                        <!--<article>
+                            <img src="./assets/checkmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>Python</h3>
+                                
+                            </div>
+                        </article>-->
+                        <!--<article>
+                            <img src="./assets/checkmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>PHP</h3>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>Visual Basic</h3>
+                                
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png"
+                            alt="Experience Icon"
+                            class="icon" />
+                            <div>
+                                <h3>HTML</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>-->
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'"/>
+    </section>
+    <section id="projects">
+        
+        <h1 class="title">Projects</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+            <div class="details-container color-contaniner">
+                <div class="article-container">
+                    <img
+                    src="./assets/cover.png"
+                    alt="Project 1"
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="experience-sub-title project-title">AWS Weather Data Engineering</h2>
+                <div class="btn-container">
+                <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/amabentsela-ace/aws-weather-data-engineering'">
+                    GitHub
+                </button>
+                <!--<button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    Live Demo
+                </button>-->
+                
+                </div>
+            </div>
+            <div class="details-container color-contaniner">
+                <div class="article-container">
+                    <img
+                    src="./assets/cover.png"
+                    alt="Project 2"
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="experience-sub-title project-title">Smart Clinic System<br/></h2>
+                <div class="btn-container">
+                <button class="btn btn-color-2 project-btn" onclick="location.href='https://smartclinic2121.byethost32.com/?i=1'">
+                    Webiste
+                </button>
+               <!-- <button class="btn btn-color-2 project-btn" onclick="location.href='https://smartclinic2121.byethost32.com/?i=1'">
+                    Live Demo
+                </button>-->
+                
+                </div>
+            </div>
+            <div class="details-container color-contaniner">
+                <div class="article-container">
+                    <img
+                    src="./assets/cover.png"
+                    alt="Project 3"
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="experience-sub-title project-title">Air Quality Prediction<br/></h2>
+                <div class="btn-container">
+                <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    GitHub
+                </button>
+              <!--  <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    Live Demo
+                </button> -->
+                
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="experience-details-container">
+            <div class="about-containers">
+            <div class="details-container color-contaniner">
+                <div class="article-container">
+                    <img
+                    src="./assets/cover.png"
+                    alt="Project 1"
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="experience-sub-title project-title">Coming Soon</h2>
+                <div class="btn-container">
+                <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    GitHub
+                </button>
+                <!--<button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    Live Demo
+                </button>-->
+                
+                </div>
+            </div>
+            <div class="details-container color-contaniner">
+                <div class="article-container">
+                    <img
+                    src="./assets/cover.png"
+                    alt="Project 2"
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="experience-sub-title project-title">Coming Soon<br/></h2>
+                <div class="btn-container">
+                <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    GitHub
+                </button>
+               <!-- <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    Live Demo
+                </button>-->
+                
+                </div>
+            </div>
+            <div class="details-container color-contaniner">
+                <div class="article-container">
+                    <img
+                    src="./assets/cover.png"
+                    alt="Project 3"
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="experience-sub-title project-title">Coming Soon<br/></h2>
+                <div class="btn-container">
+                <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    GitHub
+                </button>
+              <!--  <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    Live Demo
+                </button> -->
+                
+                </div>
+            </div>
+        </div>
+        </div>
+
+       <!-- <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'"/> -->
+    </section>
+    <section id="certifications">
+        
+        <h1 class="title">Certifications</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+            <div class="details-container color-contaniner">
+                <div class="article-container">
+                    <img
+                    src="./assets/vector.png"
+                    alt="Project 1"
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="experience-sub-title project-title">OCI Vector Search</h2>
+                <div class="btn-container">
+                <button class="btn btn-color-2 project-btn" onclick="window.open('./assets/vector.pdf')">
+                    View
+                </button>
+                <!--<button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    Live Demo
+                </button>-->
+                
+                </div>
+            </div>
+            <div class="details-container color-contaniner">
+                <div class="article-container">
+                    <img
+                    src="./assets/datascience.png"
+                    alt="Project 2"
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="experience-sub-title project-title">OCI Data Science</h2>
+                <div class="btn-container">
+                <button class="btn btn-color-2 project-btn" onclick="window.open('./assets/data.pdf')">
+                    View
+                </button>
+               <!-- <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    Live Demo
+                </button>-->
+                
+                </div>
+            </div>
+            <div class="details-container color-contaniner">
+                <div class="article-container">
+                    <img
+                    src="./assets/generative.png"
+                    alt="Project 3"
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="experience-sub-title project-title">OCI Generative AI</h2>
+                <div class="btn-container">
+                <button class="btn btn-color-2 project-btn" onclick="window.open('./assets/generative.pdf')">
+                    View
+                </button>
+              <!--  <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                    Live Demo
+                </button> -->
+                
+                </div>
+            </div>
+        </div>
+           
+        </div>
+
+       <!-- <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'"/> -->
+    </section>
+  <section id="contact">
+    <p class="section_text_p1">Get in touch</p>
+    <h1 class="title">Contact Me</h1>
+    <div class="contact-info-upper-container">
+    <div class="contact-info-container">
+        <img src="./assets/envowhite.png"
+        alt="Email icon"
+        class="icon contact-icon email-icon"
+        />
+        <p><a href="mailto:examplemail@gmail.com">amabentsela@gmail.com</a></p>
+    </div>
+    <div class="contact-info-container">
+        <img src="./assets/linkedinwhite.png"
+        alt="LinkedIn icon"
+        class="icon contact-icon"
+        />
+        <p><a href="https://www.linkedin.com">LinkedIN</a></p>
+    </div>
+    </div>
+  </section>
+  <footer>
+    <nav>
+        <div class="nav-links-container">
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Languages</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        </nav>
+        <p>Copyright&#169; 2026 Anele Mabentsela, All rights reserved</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+</html>
