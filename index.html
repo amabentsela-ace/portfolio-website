@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anele Mabentsela | IT Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+<body>
+
+    <div class="wrapper">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav id="desktop-nav">
+        <h1 class="title1" data-text="PORTFOLIO">PORTFOLIO</h1>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Languages</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <nav id="hamburger-nav">
+        <div class="title1">Portfolio</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#experience" onclick="toggleMenu()">Languages</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#certifications" onclick="toggleMenu()">Certificates</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </div>
+        </div>
+    </nav>
+
+    <section id="profile">
+        <div class="section_text">
+            <p class="section_text_p1">Hello, I'm</p>
+            <h1 class="title"><span class="loop-type"></span></h1>
+            <p class="section_text_p1">Cape Town &bull; Data Engineering &amp; Software Development</p>
+
+            <div class="btn-container">
+                <button class="btn btn-color-2" onclick="window.open('./assets/CV.pdf', '_blank', 'noopener,noreferrer')">Download CV</button>
+                <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
+            </div>
+            <div id="socials-container">
+                <img
+                    src="./assets/linkedinwhite.png"
+                    alt="My LinkedIn Profile"
+                    class="icon"
+                    onclick="window.open('https://linkedin.com/in/anele-mabentsela-024b353b2/', '_blank', 'noopener,noreferrer')"
+                />
+                <img
+                    src="./assets/githubwhite.png"
+                    alt="My GitHub Profile"
+                    class="icon"
+                    onclick="window.open('https://github.com/amabentsela-ace/', '_blank', 'noopener,noreferrer')"
+                />
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h1 class="title">About Me</h1>
+        <div class="section-container">
+            <div class="about-details-container">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <img src="./assets/expwhite.png" alt="Certifications icon" class="icon" />
+                        <h3>Certifications</h3>
+                        <p>
+                            OCI AI Vector Search<br />
+                            OCI AI Foundations<br />
+                            OCI Data Science<br />
+                            OCI Generative AI<br />
+                            OCI Cloud Database Services
+                        </p>
+                    </div>
+                    <div class="details-container">
+                        <img src="./assets/eduwhite.png" alt="Education icon" class="icon" />
+                        <h3>Education</h3>
+                        <p>Diploma in IT (Currently in 3rd Year)<br /><br />Richfield Graduate Institute of Technology</p>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <p>I'm a third-year Information Technology student at Richfield Graduate Institute of Technology based in Cape Town, with a strong interest in Data Engineering and Software Development. I enjoy building practical solutions, working with data, and exploring technologies that turn complex problems into meaningful results. I'm continuously developing my skills in programming, database management, and cloud/data technologies, with the goal of creating scalable, efficient, and impactful software and data-driven solutions.</p>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Scroll to Languages" class="icon arrow" onclick="location.href='./#experience'" />
+    </section>
+
+    <section id="experience">
+        <h1 class="title">Languages</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Frontend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/chatmark.png" alt="Skill icon" class="icon" />
+                            <div><h3>HTML</h3></div>
+                        </article>
+                        <article>
+                            <img src="./assets/chatmark.png" alt="Skill icon" class="icon" />
+                            <div><h3>CSS</h3></div>
+                        </article>
+                    </div>
+                </div>
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Backend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/chatmark.png" alt="Skill icon" class="icon" />
+                            <div><h3>JavaScript</h3></div>
+                        </article>
+                        <article>
+                            <img src="./assets/chatmark.png" alt="Skill icon" class="icon" />
+                            <div><h3>Java</h3></div>
+                        </article>
+                        <article>
+                            <img src="./assets/chatmark.png" alt="Skill icon" class="icon" />
+                            <div><h3>Python</h3></div>
+                        </article>
+                        <article>
+                            <img src="./assets/chatmark.png" alt="Skill icon" class="icon" />
+                            <div><h3>PHP</h3></div>
+                        </article>
+                        <article>
+                            <img src="./assets/chatmark.png" alt="Skill icon" class="icon" />
+                            <div><h3>Visual Basic</h3></div>
+                        </article>
+                    </div>
+                </div>
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Database</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/chatmark.png" alt="Skill icon" class="icon" />
+                            <div><h3>SQL</h3></div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Scroll to Projects" class="icon arrow" onclick="location.href='./#projects'" />
+    </section>
+
+    <section id="projects">
+        <h1 class="title">Projects</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container color-contaniner">
+                    <div class="article-container">
+                        <img src="./assets/cover.png" alt="AWS Weather Data Engineering" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">AWS Weather Data Engineering</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="window.open('https://github.com/amabentsela-ace/aws-weather-data-engineering', '_blank', 'noopener,noreferrer')">
+                            GitHub
+                        </button>
+                    </div>
+                </div>
+                <div class="details-container color-contaniner">
+                    <div class="article-container">
+                        <img src="./assets/cover.png" alt="Smart Clinic System" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">Smart Clinic System</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="window.open('https://smartclinic2121.byethost32.com/?i=1', '_blank', 'noopener,noreferrer')">
+                            Website
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications">
+        <h1 class="title">Certifications</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container color-contaniner">
+                    <div class="article-container">
+                        <img src="./assets/vector.png" alt="OCI Vector Search Certificate" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">OCI Vector Search</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="window.open('./assets/vector.pdf', '_blank', 'noopener,noreferrer')">
+                            View
+                        </button>
+                    </div>
+                </div>
+                <div class="details-container color-contaniner">
+                    <div class="article-container">
+                        <img src="./assets/datascience.png" alt="OCI Data Science Certificate" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">OCI Data Science</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="window.open('./assets/data.pdf', '_blank', 'noopener,noreferrer')">
+                            View
+                        </button>
+                    </div>
+                </div>
+                <div class="details-container color-contaniner">
+                    <div class="article-container">
+                        <img src="./assets/datascience.png" alt="OCI Cloud Database Services Certificate" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">OCI Cloud Database Services</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="window.open('./assets/clouddatabase.pdf', '_blank', 'noopener,noreferrer')">
+                            View
+                        </button>
+                    </div>
+                </div>
+                <div class="details-container color-contaniner">
+                    <div class="article-container">
+                        <img src="./assets/datascience.png" alt="OCI AI Foundations Certificate" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">OCI AI Foundations</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="window.open('./assets/aifoundations.pdf', '_blank', 'noopener,noreferrer')">
+                            View
+                        </button>
+                    </div>
+                </div>
+                <div class="details-container color-contaniner">
+                    <div class="article-container">
+                        <img src="./assets/generative.png" alt="OCI Generative AI Certificate" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">OCI Generative AI</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="window.open('./assets/generative.pdf', '_blank', 'noopener,noreferrer')">
+                            View
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <p class="section_text_p1">Get in touch</p>
+        <h1 class="title">Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="./assets/envowhite.png" alt="Email icon" class="icon contact-icon email-icon" />
+                <p><a href="mailto:amabentsela@gmail.com">amabentsela@gmail.com</a></p>
+            </div>
+            <div class="contact-info-container">
+                <img src="./assets/linkedinwhite.png" alt="LinkedIn icon" class="icon contact-icon" />
+                <p><a href="https://linkedin.com/in/anele-mabentsela-024b353b2/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Languages</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certifications">Certificates</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <p>Copyright &#169; 2026 Anele Mabentsela, All rights reserved</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+</html>
